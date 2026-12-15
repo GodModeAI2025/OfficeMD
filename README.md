@@ -252,4 +252,4 @@ compat/                     Kompatibilitätsberichte
 
 ## Lizenz
 
-MIT
+Privates Forschungs- und Schulungsprojekt. Für den eigenen Quellcode gilt die [MIT-Lizenz](LICENSE).
